@@ -42,6 +42,14 @@ Validate the theme files parse cleanly in Fish:
 fish -c "source ./fish/blood.theme"
 ```
 
+### Zellij
+
+Validate the `.kdl` theme files with Zellij:
+
+```bash
+zellij setup --check
+```
+
 ## Pull Request Checklist
 
 - [ ] Colors match [`palette/blood.json`](palette/blood.json) and [`palette/hemo.json`](palette/hemo.json).

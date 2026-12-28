@@ -18,6 +18,7 @@ Includes two faithful variants extracted from `blood-lang.org`:
 | **Ghostty** | `blood`, `hemo` | [`ghostty/`](ghostty/) |
 | **Kitty** | `blood`, `hemo` | [`kitty/`](kitty/) |
 | **Alacritty** | `blood`, `hemo` | [`alacritty/`](alacritty/) |
+| **Zellij** | `blood`, `hemo` | [`zellij/`](zellij/) |
 
 Machine-readable palette specifications for creating new app themes live in [`palette/blood.json`](palette/blood.json) and [`palette/hemo.json`](palette/hemo.json).
 
@@ -151,6 +152,15 @@ See [`neovim/README.md`](neovim/README.md) for all configuration options, lualin
 
 ### Fish Shell
 
+Using **Oh My Fish**:
+
+```fish
+omf install https://github.com/kimusan/blood-theme
+# Switch anytime with: blood_theme blood | blood_theme hemo
+```
+
+Or manually via `fish_config`:
+
 ```fish
 mkdir -p ~/.config/fish/themes
 cp fish/blood.theme fish/hemo.theme ~/.config/fish/themes/
@@ -160,11 +170,12 @@ fish_config theme save blood
 
 See [`fish/README.md`](fish/README.md) for details.
 
-### Terminals (Ghostty, Kitty, Alacritty)
+### Terminals & Multiplexers (Ghostty, Kitty, Alacritty, Zellij)
 
 - **Ghostty**: copy `ghostty/blood` and `ghostty/hemo` to `~/.config/ghostty/themes/` and set `theme = blood` (see [`ghostty/README.md`](ghostty/README.md)).
 - **Kitty**: copy `kitty/*.conf` to `~/.config/kitty/themes/` and `include themes/blood.conf` (see [`kitty/README.md`](kitty/README.md)).
 - **Alacritty**: copy `alacritty/*.toml` to `~/.config/alacritty/themes/` and import in `alacritty.toml` (see [`alacritty/README.md`](alacritty/README.md)).
+- **Zellij**: copy `zellij/blood.kdl` and `zellij/hemo.kdl` to `~/.config/zellij/themes/` and set `theme "blood"` in `config.kdl` (see [`zellij/README.md`](zellij/README.md)).
 
 ---
 
