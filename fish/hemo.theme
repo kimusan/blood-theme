@@ -1,0 +1,39 @@
+# name: Hemo
+# license: 'MIT'
+# preferred_background: 161127
+# url: https://github.com/kimusan/blood-theme
+
+fish_color_normal f7e6ee
+fish_color_command fff3f6
+fish_color_keyword ff8fb1
+fish_color_quote 9ff0d0
+fish_color_redirection ff93ae --bold
+fish_color_end ff8fb1
+fish_color_error ff5e90 --bold
+fish_color_param f1d5e3
+fish_color_valid_path --underline
+fish_color_option cdb8ff
+fish_color_comment a4819a
+fish_color_selection fff3ec --bold --background=352a4a
+fish_color_operator ff93ae
+fish_color_escape a8e0ff
+fish_color_autosuggestion 81658f
+fish_color_cwd a8e0ff
+fish_color_cwd_root ff5e90
+fish_color_user 9ff0d0
+fish_color_host cdb8ff
+fish_color_host_remote ffc9a8
+fish_color_status ff5e90
+fish_color_cancel --reverse
+fish_color_match --background=4b274b
+fish_color_search_match fff3ec --bold --background=352a4a
+fish_color_history_current fff3ec --bold
+
+fish_pager_color_progress 2a1626 --background=ff8fb1
+fish_pager_color_completion f7e6ee
+fish_pager_color_prefix ff8fb1 --bold --underline
+fish_pager_color_description c5b0ce
+fish_pager_color_selected_background --background=352a4a
+fish_pager_color_selected_prefix fff3ec --bold --underline
+fish_pager_color_selected_completion fff3ec
+fish_pager_color_selected_description ffe6a3

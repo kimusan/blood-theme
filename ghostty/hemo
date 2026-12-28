@@ -1,0 +1,24 @@
+# Hemo — https://blood-lang.org/ (hemo mode)
+palette = 0=#241b38
+palette = 1=#ff5e90
+palette = 2=#9ff0d0
+palette = 3=#ffe6a3
+palette = 4=#a8e0ff
+palette = 5=#cdb8ff
+palette = 6=#9de8e0
+palette = 7=#f7e6ee
+palette = 8=#6c5678
+palette = 9=#ff8fb1
+palette = 10=#b8f7de
+palette = 11=#ffc9a8
+palette = 12=#c4c8ff
+palette = 13=#ff93ae
+palette = 14=#bcebff
+palette = 15=#fff3ec
+
+background = #161127
+foreground = #f7e6ee
+cursor-color = #ff8fb1
+cursor-text = #2a1626
+selection-background = #352a4a
+selection-foreground = #fff3ec

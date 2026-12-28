@@ -1,0 +1,65 @@
+{
+  "name": "Blood",
+  "slug": "blood",
+  "source": "https://blood-lang.org/",
+  "description": "Warm ink-black ground, printed crimson, bone ink, warm gold, stone gray, and sage green from the Blood programming language homepage.",
+  "surfaces": {
+    "bg": "#0a0a0a",
+    "bg_deep": "#050505",
+    "bg_dark": "#111111",
+    "bg_surface": "#161616",
+    "bg_highlight": "#1d1d1d",
+    "bg_visual": "#4b1a26",
+    "bg_search": "#36171f",
+    "border": "#262626",
+    "border_bright": "#454545"
+  },
+  "ink": {
+    "fg": "#e3e1dd",
+    "fg_bright": "#f2f2f2",
+    "white": "#ffffff",
+    "fg_dim": "#a2a2a2",
+    "stone": "#a8a195",
+    "comment": "#686868",
+    "muted": "#5c5c5c",
+    "subtle": "#333333"
+  },
+  "accents": {
+    "crimson": "#dc1f3a",
+    "crimson_bright": "#ff4258",
+    "crimson_kick": "#e8324c",
+    "crimson_soft": "#d94a5e",
+    "crimson_deep": "#b8162e",
+    "gold": "#d1bc8c",
+    "gold_bright": "#e2cf9e",
+    "sage": "#9ccb7e",
+    "steel": "#7a95ad",
+    "steel_bright": "#94b0c9",
+    "verdigris": "#78a8a3",
+    "plum": "#b86b86"
+  },
+  "diff": {
+    "add": "#172015",
+    "delete": "#250d11",
+    "change": "#1f1b14",
+    "text": "#342c1d"
+  },
+  "ansi": {
+    "0": "#141414",
+    "1": "#dc1f3a",
+    "2": "#9ccb7e",
+    "3": "#d1bc8c",
+    "4": "#7a95ad",
+    "5": "#b86b86",
+    "6": "#78a8a3",
+    "7": "#e3e1dd",
+    "8": "#686868",
+    "9": "#ff4258",
+    "10": "#b2db97",
+    "11": "#e2cf9e",
+    "12": "#94b0c9",
+    "13": "#d94a5e",
+    "14": "#92c2bd",
+    "15": "#f2f2f2"
+  }
+}

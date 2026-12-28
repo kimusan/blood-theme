@@ -1,0 +1,24 @@
+# Blood — https://blood-lang.org/
+palette = 0=#141414
+palette = 1=#dc1f3a
+palette = 2=#9ccb7e
+palette = 3=#d1bc8c
+palette = 4=#7a95ad
+palette = 5=#b86b86
+palette = 6=#78a8a3
+palette = 7=#e3e1dd
+palette = 8=#686868
+palette = 9=#ff4258
+palette = 10=#b2db97
+palette = 11=#e2cf9e
+palette = 12=#94b0c9
+palette = 13=#d94a5e
+palette = 14=#92c2bd
+palette = 15=#f2f2f2
+
+background = #0a0a0a
+foreground = #e3e1dd
+cursor-color = #dc1f3a
+cursor-text = #0a0a0a
+selection-background = #4b1a26
+selection-foreground = #f2f2f2

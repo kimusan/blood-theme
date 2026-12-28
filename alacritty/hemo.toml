@@ -1,0 +1,55 @@
+# Hemo — https://blood-lang.org/ (hemo mode)
+
+[colors.primary]
+background = "#161127"
+foreground = "#f7e6ee"
+dim_foreground = "#c5b0ce"
+bright_foreground = "#fff3ec"
+
+[colors.cursor]
+text = "#2a1626"
+cursor = "#ff8fb1"
+
+[colors.vi_mode_cursor]
+text = "#2a1626"
+cursor = "#ff5e90"
+
+[colors.selection]
+text = "#fff3ec"
+background = "#352a4a"
+
+[colors.search.matches]
+foreground = "#fff3ec"
+background = "#4b274b"
+
+[colors.search.focused_match]
+foreground = "#2a1626"
+background = "#ff8fb1"
+
+[colors.hints.start]
+foreground = "#2a1626"
+background = "#ffe6a3"
+
+[colors.hints.end]
+foreground = "#fff3ec"
+background = "#352a4a"
+
+[colors.normal]
+black = "#241b38"
+red = "#ff5e90"
+green = "#9ff0d0"
+yellow = "#ffe6a3"
+blue = "#a8e0ff"
+magenta = "#cdb8ff"
+cyan = "#9de8e0"
+white = "#f7e6ee"
+
+[colors.bright]
+black = "#6c5678"
+red = "#ff8fb1"
+green = "#b8f7de"
+yellow = "#ffc9a8"
+blue = "#c4c8ff"
+magenta = "#ff93ae"
+cyan = "#bcebff"
+white = "#fff3ec"

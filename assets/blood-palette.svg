@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="360" viewBox="0 0 840 360" fill="none">
+  <rect width="840" height="360" rx="12" fill="#0a0a0a" stroke="#262626" stroke-width="1.5"/>
+  <!-- Header -->
+  <text x="28" y="42" fill="#f2f2f2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">BLOOD</text>
+  <text x="108" y="42" fill="#dc1f3a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">https://blood-lang.org/</text>
+  <text x="28" y="64" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Warm ink-black ground · Printed crimson · Bone ink · Warm gold · Stone · Sage</text>
+
+  <!-- Row 1: Surfaces & Ink -->
+  <text x="28" y="96" fill="#a2a2a2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">SURFACES &amp; INK</text>
+
+  <rect x="28" y="106" width="90" height="44" rx="6" fill="#0a0a0a" stroke="#262626"/>
+  <text x="36" y="166" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">bg</text>
+  <text x="36" y="180" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#0a0a0a</text>
+
+  <rect x="128" y="106" width="90" height="44" rx="6" fill="#161616" stroke="#262626"/>
+  <text x="136" y="166" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">surface</text>
+  <text x="136" y="180" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#161616</text>
+
+  <rect x="228" y="106" width="90" height="44" rx="6" fill="#4b1a26" stroke="#262626"/>
+  <text x="236" y="166" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">visual</text>
+  <text x="236" y="180" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#4b1a26</text>
+
+  <rect x="328" y="106" width="90" height="44" rx="6" fill="#262626" stroke="#454545"/>
+  <text x="336" y="166" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">border</text>
+  <text x="336" y="180" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#262626</text>
+
+  <rect x="428" y="106" width="90" height="44" rx="6" fill="#686868"/>
+  <text x="436" y="166" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">comment</text>
+  <text x="436" y="180" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#686868</text>
+
+  <rect x="528" y="106" width="90" height="44" rx="6" fill="#a8a195"/>
+  <text x="536" y="166" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">stone</text>
+  <text x="536" y="180" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#a8a195</text>
+
+  <rect x="628" y="106" width="90" height="44" rx="6" fill="#e3e1dd"/>
+  <text x="636" y="166" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">fg</text>
+  <text x="636" y="180" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#e3e1dd</text>
+
+  <rect x="728" y="106" width="84" height="44" rx="6" fill="#f2f2f2"/>
+  <text x="736" y="166" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">fg_bright</text>
+  <text x="736" y="180" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#f2f2f2</text>
+
+  <!-- Row 2: Accents -->
+  <text x="28" y="218" fill="#a2a2a2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">ACCENTS &amp; SYNTAX</text>
+
+  <rect x="28" y="228" width="90" height="44" rx="6" fill="#dc1f3a"/>
+  <text x="36" y="288" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">crimson</text>
+  <text x="36" y="302" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#dc1f3a</text>
+
+  <rect x="128" y="228" width="90" height="44" rx="6" fill="#ff4258"/>
+  <text x="136" y="288" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">bright</text>
+  <text x="136" y="302" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#ff4258</text>
+
+  <rect x="228" y="228" width="90" height="44" rx="6" fill="#d94a5e"/>
+  <text x="236" y="288" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">soft</text>
+  <text x="236" y="302" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#d94a5e</text>
+
+  <rect x="328" y="228" width="90" height="44" rx="6" fill="#d1bc8c"/>
+  <text x="336" y="288" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">gold</text>
+  <text x="336" y="302" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#d1bc8c</text>
+
+  <rect x="428" y="228" width="90" height="44" rx="6" fill="#9ccb7e"/>
+  <text x="436" y="288" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">sage</text>
+  <text x="436" y="302" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#9ccb7e</text>
+
+  <rect x="528" y="228" width="90" height="44" rx="6" fill="#7a95ad"/>
+  <text x="536" y="288" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">steel</text>
+  <text x="536" y="302" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#7a95ad</text>
+
+  <rect x="628" y="228" width="90" height="44" rx="6" fill="#78a8a3"/>
+  <text x="636" y="288" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">verdigris</text>
+  <text x="636" y="302" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#78a8a3</text>
+
+  <rect x="728" y="228" width="84" height="44" rx="6" fill="#b86b86"/>
+  <text x="736" y="288" fill="#e3e1dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">plum</text>
+  <text x="736" y="302" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">#b86b86</text>
+
+  <!-- Sample code bar -->
+  <rect x="28" y="318" width="784" height="28" rx="4" fill="#161616" stroke="#262626"/>
+  <text x="40" y="336" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    <tspan fill="#dc1f3a">fn</tspan>
+    <tspan fill="#ffffff"> has_byte</tspan>
+    <tspan fill="#686868">(</tspan>
+    <tspan fill="#e3e1dd">data</tspan>
+    <tspan fill="#686868">: &amp;[</tspan>
+    <tspan fill="#a8a195">u8</tspan>
+    <tspan fill="#686868">]) -&gt; </tspan>
+    <tspan fill="#a8a195">bool</tspan>
+    <tspan fill="#686868"> { </tspan>
+    <tspan fill="#dc1f3a">let</tspan>
+    <tspan fill="#e3e1dd"> n </tspan>
+    <tspan fill="#d94a5e">=</tspan>
+    <tspan fill="#d1bc8c"> 32</tspan>
+    <tspan fill="#686868">; </tspan>
+    <tspan fill="#d1bc8c">"avx2"</tspan>
+    <tspan fill="#686868"> // zero-cost</tspan>
+    <tspan fill="#686868"> }</tspan>
+  </text>
+</svg>

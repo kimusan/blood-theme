@@ -1,0 +1,62 @@
+{
+  "name": "Hemo",
+  "slug": "hemo",
+  "source": "https://blood-lang.org/ (hemo mode)",
+  "description": "Midnight plum and pastel cotton-candy variant from the Blood programming language homepage.",
+  "surfaces": {
+    "bg": "#161127",
+    "bg_deep": "#140f24",
+    "bg_dark": "#120d21",
+    "bg_surface": "#1d1730",
+    "bg_highlight": "#271e39",
+    "bg_visual": "#352a4a",
+    "bg_search": "#4b274b",
+    "border": "#544061",
+    "border_bright": "#705576"
+  },
+  "ink": {
+    "fg": "#f7e6ee",
+    "fg_bright": "#fff3ec",
+    "white": "#fff3f6",
+    "fg_dim": "#f1d5e3",
+    "mute": "#c5b0ce",
+    "punct": "#c497ad",
+    "comment": "#a4819a",
+    "subtle": "#3d2e4d"
+  },
+  "accents": {
+    "pink": "#ff8fb1",
+    "pink_bright": "#ff93ae",
+    "pink_hot": "#ff5e90",
+    "lav": "#cdb8ff",
+    "mint": "#9ff0d0",
+    "peach": "#ffc9a8",
+    "gold": "#ffe6a3",
+    "sky": "#a8e0ff",
+    "cocoa": "#2a1626"
+  },
+  "diff": {
+    "add": "#1e2d34",
+    "delete": "#361b34",
+    "change": "#2c243a",
+    "text": "#3d304c"
+  },
+  "ansi": {
+    "0": "#241b38",
+    "1": "#ff5e90",
+    "2": "#9ff0d0",
+    "3": "#ffe6a3",
+    "4": "#a8e0ff",
+    "5": "#cdb8ff",
+    "6": "#9de8e0",
+    "7": "#f7e6ee",
+    "8": "#6c5678",
+    "9": "#ff8fb1",
+    "10": "#b8f7de",
+    "11": "#ffc9a8",
+    "12": "#c4c8ff",
+    "13": "#ff93ae",
+    "14": "#bcebff",
+    "15": "#fff3ec"
+  }
+}

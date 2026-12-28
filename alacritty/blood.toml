@@ -1,0 +1,55 @@
+# Blood — https://blood-lang.org/
+
+[colors.primary]
+background = "#0a0a0a"
+foreground = "#e3e1dd"
+dim_foreground = "#a2a2a2"
+bright_foreground = "#f2f2f2"
+
+[colors.cursor]
+text = "#0a0a0a"
+cursor = "#dc1f3a"
+
+[colors.vi_mode_cursor]
+text = "#0a0a0a"
+cursor = "#ff4258"
+
+[colors.selection]
+text = "#f2f2f2"
+background = "#4b1a26"
+
+[colors.search.matches]
+foreground = "#f2f2f2"
+background = "#36171f"
+
+[colors.search.focused_match]
+foreground = "#0a0a0a"
+background = "#dc1f3a"
+
+[colors.hints.start]
+foreground = "#0a0a0a"
+background = "#d1bc8c"
+
+[colors.hints.end]
+foreground = "#f2f2f2"
+background = "#4b1a26"
+
+[colors.normal]
+black = "#141414"
+red = "#dc1f3a"
+green = "#9ccb7e"
+yellow = "#d1bc8c"
+blue = "#7a95ad"
+magenta = "#b86b86"
+cyan = "#78a8a3"
+white = "#e3e1dd"
+
+[colors.bright]
+black = "#686868"
+red = "#ff4258"
+green = "#b2db97"
+yellow = "#e2cf9e"
+blue = "#94b0c9"
+magenta = "#d94a5e"
+cyan = "#92c2bd"
+white = "#f2f2f2"
