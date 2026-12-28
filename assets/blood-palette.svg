@@ -2,7 +2,6 @@
   <rect width="840" height="360" rx="12" fill="#0a0a0a" stroke="#262626" stroke-width="1.5"/>
   <!-- Header -->
   <text x="28" y="42" fill="#f2f2f2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">BLOOD</text>
-  <text x="108" y="42" fill="#dc1f3a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">https://blood-lang.org/</text>
   <text x="28" y="64" fill="#686868" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Warm ink-black ground · Printed crimson · Bone ink · Warm gold · Stone · Sage</text>
 
   <!-- Row 1: Surfaces & Ink -->
