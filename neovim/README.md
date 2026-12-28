@@ -7,6 +7,16 @@ Includes two variants:
 - **`blood`** — Warm ink-black ground (`#0a0a0a`), printed crimson (`#dc1f3a`), bone foreground (`#e3e1dd`), warm gold (`#d1bc8c`), stone (`#a8a195`), and sage (`#9ccb7e`).
 - **`hemo`** — Midnight plum (`#161127` / `#1d1730`), cotton-candy pink (`#ff8fb1`), cream (`#f7e6ee`), lavender (`#cdb8ff`), mint (`#9ff0d0`), peach (`#ffc9a8`), gold (`#ffe6a3`), and sky (`#a8e0ff`).
 
+## Screenshots
+
+### Blood
+
+![Neovim Blood Theme](screenshot-blood.png)
+
+### Hemo
+
+![Neovim Hemo Theme](screenshot-hemo.png)
+
 ## Installation
 
 ### LazyVim

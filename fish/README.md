@@ -2,6 +2,16 @@
 
 Fish shell color themes (`.theme`) matching [blood-lang.org](https://blood-lang.org/).
 
+## Screenshots
+
+### Blood
+
+![Fish Blood Theme](screenshot-blood.png)
+
+### Hemo
+
+![Fish Hemo Theme](screenshot-hemo.png)
+
 ## Installation
 
 ### Oh My Fish (OMF)

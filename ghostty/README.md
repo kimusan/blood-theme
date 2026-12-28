@@ -1,5 +1,15 @@
 # Blood & Hemo for Ghostty
 
+## Screenshots
+
+### Blood
+
+![Ghostty Blood Theme](screenshot-blood.png)
+
+### Hemo
+
+![Ghostty Hemo Theme](screenshot-hemo.png)
+
 ## Installation
 
 Copy the theme files into your Ghostty themes directory:

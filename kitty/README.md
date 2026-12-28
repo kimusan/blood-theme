@@ -1,5 +1,15 @@
 # Blood & Hemo for Kitty
 
+## Screenshots
+
+### Blood
+
+![Kitty Blood Theme](screenshot-blood.png)
+
+### Hemo
+
+![Kitty Hemo Theme](screenshot-hemo.png)
+
 ## Installation
 
 Copy the theme files into your Kitty themes directory:

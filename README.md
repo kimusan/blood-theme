@@ -11,14 +11,14 @@ Includes two faithful variants extracted from `blood-lang.org`:
 
 ## Included Ports
 
-| Application | Variants | Directory |
-| :--- | :--- | :--- |
-| **Neovim** (Treesitter, LSP, LazyVim) | `blood`, `hemo` | [`neovim/`](neovim/) |
-| **Fish Shell** | `blood`, `hemo` | [`fish/`](fish/) |
-| **Ghostty** | `blood`, `hemo` | [`ghostty/`](ghostty/) |
-| **Kitty** | `blood`, `hemo` | [`kitty/`](kitty/) |
-| **Alacritty** | `blood`, `hemo` | [`alacritty/`](alacritty/) |
-| **Zellij** | `blood`, `hemo` | [`zellij/`](zellij/) |
+| Application | Variants | Directory | Previews |
+| :--- | :--- | :--- | :--- |
+| **Neovim** (Treesitter, LSP, LazyVim) | `blood`, `hemo` | [`neovim/`](neovim/) | [Blood](neovim/screenshot-blood.png) · [Hemo](neovim/screenshot-hemo.png) |
+| **Fish Shell** | `blood`, `hemo` | [`fish/`](fish/) | [Blood](fish/screenshot-blood.png) · [Hemo](fish/screenshot-hemo.png) |
+| **Ghostty** | `blood`, `hemo` | [`ghostty/`](ghostty/) | [Blood](ghostty/screenshot-blood.png) · [Hemo](ghostty/screenshot-hemo.png) |
+| **Kitty** | `blood`, `hemo` | [`kitty/`](kitty/) | [Blood](kitty/screenshot-blood.png) · [Hemo](kitty/screenshot-hemo.png) |
+| **Alacritty** | `blood`, `hemo` | [`alacritty/`](alacritty/) | [Blood](alacritty/screenshot-blood.png) · [Hemo](alacritty/screenshot-hemo.png) |
+| **Zellij** | `blood`, `hemo` | [`zellij/`](zellij/) | [Blood](zellij/screenshot-blood.png) · [Hemo](zellij/screenshot-hemo.png) |
 
 Machine-readable palette specifications for creating new app themes live in [`palette/blood.json`](palette/blood.json) and [`palette/hemo.json`](palette/hemo.json).
 

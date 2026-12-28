@@ -1,5 +1,15 @@
 # Blood & Hemo for Alacritty
 
+## Screenshots
+
+### Blood
+
+![Alacritty Blood Theme](screenshot-blood.png)
+
+### Hemo
+
+![Alacritty Hemo Theme](screenshot-hemo.png)
+
 ## Installation
 
 Copy the theme files into your Alacritty themes directory:
