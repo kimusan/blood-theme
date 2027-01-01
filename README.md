@@ -191,6 +191,13 @@ See [`fish/README.md`](fish/README.md) for details.
 
 ---
 
+## Other Projects Using This Theme
+
+- **[Mastui](https://github.com/kimusan/mastui)**
+- **[espressoMail](https://github.com/kimusan/espressomail)**
+
+---
+
 ## Contributing
 
 Contributions and ports for new applications are very welcome! Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) before opening a pull request.
