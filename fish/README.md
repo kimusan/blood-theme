@@ -37,6 +37,12 @@ blood_theme blood
 blood_theme hemo
 ```
 
+If your terminal does not use a Nerd Font, enable ASCII prompt separators with:
+
+```fish
+set -U blood_theme_ascii 1
+```
+
 To uninstall via OMF:
 
 ```fish
