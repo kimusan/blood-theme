@@ -91,4 +91,12 @@ else
   set -g fish_pager_color_selected_completion f2f2f2
   set -g fish_pager_color_selected_description d1bc8c --italics
 end
+
+set -l __blood_root (dirname (dirname (status filename)))
+if test -f "$__blood_root/fish_prompt.fish"
+  source "$__blood_root/fish_prompt.fish"
+end
+if test -f "$__blood_root/fish_right_prompt.fish"
+  source "$__blood_root/fish_right_prompt.fish"
+end
 true
