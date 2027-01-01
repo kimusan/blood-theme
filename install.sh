@@ -554,9 +554,19 @@ if prompt_yn "Install Zellij themes?" "y"; then
         update_config_line "$ZJSTATUS_LAYOUT" '^[[:space:]]*color_alert[[:space:]]+'  "                color_alert  \"${c_alert}\""
       }
       run_with_spinner "Updating zjstatus colors in $(basename "$ZJSTATUS_LAYOUT")" configure_zjstatus
-    else
-      hint_line "Or use default_layout \"${VARIANT}\" in config.kdl for the bundled zjstatus layout"
     fi
+  fi
+
+  if prompt_yn "Set 'default_layout \"${VARIANT}\"' in $ZELLIJ_DIR/config.kdl?" "n"; then
+    configure_zellij_layout() {
+      update_config_line "$ZELLIJ_DIR/config.kdl" '^[[:space:]]*default_layout[[:space:]]+"[^"]+"' "default_layout \"${VARIANT}\""
+    }
+    run_with_spinner "Setting Zellij default_layout to '${VARIANT}'" configure_zellij_layout
+  fi
+
+  if [[ -f "$ZELLIJ_DIR/config.kdl" ]] && grep -qE '^[[:space:]]*session_serialization[[:space:]]+true' "$ZELLIJ_DIR/config.kdl"; then
+    hint_line "Run 'zellij delete-session <name>' before restarting so new_tab_template reloads"
+    NOTES_SUMMARY+=("Zellij: run 'zellij delete-session <name>' (instead of kill-session) to refresh cached new_tab_template")
   fi
 else
   skip_line "Skipped Zellij"
