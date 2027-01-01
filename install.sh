@@ -358,8 +358,17 @@ fi
 
 # 2. Fish Shell
 FISH_THEMES_DIR="$XDG_CFG/fish/themes"
+OMF_DIR="${OMF_PATH:-$XDG_DATA/omf}"
+OMF_CFG="${OMF_CONFIG:-$XDG_CFG/omf}"
+HAS_OMF=0
 FISH_STATUS="not detected"
-command -v fish >/dev/null 2>&1 && FISH_STATUS="detected"
+if command -v fish >/dev/null 2>&1; then
+  FISH_STATUS="detected"
+  if [[ -f "$OMF_DIR/init.fish" ]]; then
+    HAS_OMF=1
+    FISH_STATUS="Oh My Fish detected"
+  fi
+fi
 
 step_header 2 6 "Fish Shell" "$FISH_STATUS"
 if prompt_yn "Install Fish shell themes?" "y"; then
@@ -372,6 +381,39 @@ if prompt_yn "Install Fish shell themes?" "y"; then
   }
   run_with_spinner "Installing and activating Fish '${VARIANT}' theme" install_fish_themes
   INSTALLED_SUMMARY+=("Fish ($FISH_THEMES_DIR)")
+
+  if [[ "$HAS_OMF" -eq 1 ]] && prompt_yn "Install & activate Oh My Fish theme (blood-theme)?" "y"; then
+    install_omf_theme() {
+      local omf_url="${BLOOD_OMF_URL:-https://github.com/kimusan/blood-theme}"
+      OMF_PATH="$OMF_DIR" OMF_CONFIG="$OMF_CFG" XDG_CONFIG_HOME="$XDG_CFG" XDG_DATA_HOME="$XDG_DATA" \
+        fish -c '
+          source "$OMF_PATH/init.fish"
+          set -g fish_function_path "$OMF_PATH/pkg/omf/functions" "$OMF_PATH/pkg/omf/functions/"{cli,core,index,packages,repo,themes,util,bundle} $fish_function_path
+          source "$OMF_PATH/pkg/omf/functions/omf.fish"
+          set -U blood_theme_variant "'"${VARIANT}"'"
+
+          if test -d "$OMF_PATH/pkg/blood-theme"
+            omf remove blood-theme >/dev/null 2>&1; or rm -rf "$OMF_PATH/pkg/blood-theme"
+          end
+
+          if test -d "$OMF_PATH/themes/blood-theme"
+            if test -d "$OMF_PATH/themes/blood-theme/.git"
+              omf update blood-theme >/dev/null 2>&1; or true
+            end
+            source "$OMF_PATH/themes/blood-theme/hooks/install.fish" >/dev/null 2>&1
+          else
+            omf install "'"$omf_url"'" >/dev/null 2>&1
+              or omf.packages.install "'"$omf_url"'" >/dev/null 2>&1
+          end
+
+          if functions -q blood_theme
+            blood_theme "'"${VARIANT}"'" >/dev/null 2>&1
+          end
+        '
+    }
+    run_with_spinner "Installing Oh My Fish theme (blood-theme · ${VARIANT})" install_omf_theme
+    INSTALLED_SUMMARY+=("Oh My Fish ($OMF_DIR/themes/blood-theme)")
+  fi
 else
   skip_line "Skipped Fish Shell"
 fi
