@@ -129,7 +129,7 @@ Run the step-by-step installer from a local clone or directly via `curl`:
 ```bash
 ./install.sh
 # or:
-curl -fsSL https://raw.githubusercontent.com/kimusan/blood-theme/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/kimusan/blood-theme/master/install.sh | bash
 ```
 
 Options: `./install.sh --variant hemo --yes` (non-interactive) or `./install.sh --dry-run`.
