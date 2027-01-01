@@ -6,6 +6,8 @@ function blood_theme --description "Switch between Blood and Hemo Fish shell col
 
   switch $variant
     case blood hemo
+      set -U blood_theme_variant $variant
+
       set -l root (dirname (dirname (status filename)))
       set -l fish_cfg $__fish_config_dir
       test -n "$fish_cfg"; or set fish_cfg "$HOME/.config/fish"
@@ -16,8 +18,14 @@ function blood_theme --description "Switch between Blood and Hemo Fish shell col
         command cp -f "$root/fish/blood.theme" "$root/fish/hemo.theme" "$themes_dir/"
       end
 
-      fish_config theme choose $variant
-      and printf 'y\n' | fish_config theme save $variant >/dev/null
+      if functions -q fish_config
+        fish_config theme choose $variant
+        and printf 'y\n' | fish_config theme save $variant >/dev/null
+      end
+
+      if test -f "$root/conf.d/blood_theme.fish"
+        source "$root/conf.d/blood_theme.fish"
+      end
     case -h --help
       echo "Usage: blood_theme [blood|hemo]"
     case '*'

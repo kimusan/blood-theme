@@ -5,3 +5,7 @@ set -l themes_dir "$fish_cfg/themes"
 
 command mkdir -p "$themes_dir"
 command cp -f "$root/fish/blood.theme" "$root/fish/hemo.theme" "$themes_dir/"
+
+if test -f "$root/conf.d/blood_theme.fish"
+  source "$root/conf.d/blood_theme.fish"
+end

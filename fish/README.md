@@ -16,13 +16,20 @@ Fish shell color themes (`.theme`) matching [blood-lang.org](https://blood-lang.
 
 ### Oh My Fish (OMF)
 
-Install directly as an Oh My Fish package (this installs the color schemes without overwriting your existing prompt theme):
+Install directly as an Oh My Fish theme (provides both the Blood/Hemo Fish color schemes and a matching prompt):
 
 ```fish
 omf install https://github.com/kimusan/blood-theme
 ```
 
-Switch between variants anytime with the included `blood_theme` function:
+You can inspect or re-select it with `omf theme`:
+
+```fish
+omf theme
+omf theme blood-theme
+```
+
+Switch between the `blood` and `hemo` color variants anytime with:
 
 ```fish
 blood_theme blood
