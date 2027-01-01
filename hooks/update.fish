@@ -9,3 +9,4 @@ command cp -f "$root/fish/blood.theme" "$root/fish/hemo.theme" "$themes_dir/"
 if test -f "$root/conf.d/blood_theme.fish"
   source "$root/conf.d/blood_theme.fish"
 end
+true

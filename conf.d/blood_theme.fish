@@ -91,3 +91,4 @@ else
   set -g fish_pager_color_selected_completion f2f2f2
   set -g fish_pager_color_selected_description d1bc8c --italics
 end
+true
