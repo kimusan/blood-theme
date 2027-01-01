@@ -498,16 +498,27 @@ fi
 # 6. Zellij
 ZELLIJ_DIR="$XDG_CFG/zellij"
 ZELLIJ_THEMES="$ZELLIJ_DIR/themes"
+ZELLIJ_LAYOUTS="$ZELLIJ_DIR/layouts"
+ZJSTATUS_LAYOUT=""
+if compgen -G "$ZELLIJ_LAYOUTS/*.kdl" >/dev/null 2>&1; then
+  ZJSTATUS_LAYOUT="$(grep -l "zjstatus" "$ZELLIJ_LAYOUTS"/*.kdl 2>/dev/null | head -n 1 || true)"
+fi
+
 ZELLIJ_STATUS="not detected"
-command -v zellij >/dev/null 2>&1 && ZELLIJ_STATUS="detected"
+if command -v zellij >/dev/null 2>&1; then
+  ZELLIJ_STATUS="detected"
+  [[ -n "$ZJSTATUS_LAYOUT" ]] && ZELLIJ_STATUS="detected · zjstatus"
+fi
 
 step_header 6 6 "Zellij" "$ZELLIJ_STATUS"
 if prompt_yn "Install Zellij themes?" "y"; then
   install_zellij() {
-    mkdir -p "$ZELLIJ_THEMES"
+    mkdir -p "$ZELLIJ_THEMES" "$ZELLIJ_LAYOUTS"
     cp -f "$SRC_DIR/zellij/blood.kdl" "$SRC_DIR/zellij/hemo.kdl" "$ZELLIJ_THEMES/"
+    cp -f "$SRC_DIR/zellij/zjstatus/blood.kdl" "$ZELLIJ_LAYOUTS/blood.kdl"
+    cp -f "$SRC_DIR/zellij/zjstatus/hemo.kdl" "$ZELLIJ_LAYOUTS/hemo.kdl"
   }
-  run_with_spinner "Copying Zellij themes to $ZELLIJ_THEMES" install_zellij
+  run_with_spinner "Copying Zellij & zjstatus themes to $ZELLIJ_DIR" install_zellij
   INSTALLED_SUMMARY+=("Zellij ($ZELLIJ_THEMES)")
 
   if prompt_yn "Set 'theme \"${VARIANT}\"' in $ZELLIJ_DIR/config.kdl?" "n"; then
@@ -521,6 +532,31 @@ if prompt_yn "Install Zellij themes?" "y"; then
   else
     hint_line "Add to ~/.config/zellij/config.kdl: theme \"${VARIANT}\""
     NOTES_SUMMARY+=("Zellij: add 'theme \"${VARIANT}\"' to $ZELLIJ_DIR/config.kdl")
+  fi
+
+  if [[ -n "$ZJSTATUS_LAYOUT" ]] && grep -qE '^[[:space:]]*color_bg[[:space:]]+' "$ZJSTATUS_LAYOUT"; then
+    if prompt_yn "Apply '${VARIANT}' zjstatus palette to $(basename "$ZJSTATUS_LAYOUT")?" "n"; then
+      configure_zjstatus() {
+        local c_bg c_bg2 c_fg c_dim c_accent c_active c_alert
+        if [[ "$VARIANT" == "hemo" ]]; then
+          c_bg="#161127" c_bg2="#271e39" c_fg="#f7e6ee" c_dim="#a4819a"
+          c_accent="#ff8fb1" c_active="#ff5e90" c_alert="#ffe6a3"
+        else
+          c_bg="#0a0a0a" c_bg2="#1d1d1d" c_fg="#e3e1dd" c_dim="#686868"
+          c_accent="#dc1f3a" c_active="#ff4258" c_alert="#d1bc8c"
+        fi
+        update_config_line "$ZJSTATUS_LAYOUT" '^[[:space:]]*color_bg[[:space:]]+'     "                color_bg     \"${c_bg}\""
+        update_config_line "$ZJSTATUS_LAYOUT" '^[[:space:]]*color_bg2[[:space:]]+'    "                color_bg2    \"${c_bg2}\""
+        update_config_line "$ZJSTATUS_LAYOUT" '^[[:space:]]*color_fg[[:space:]]+'     "                color_fg     \"${c_fg}\""
+        update_config_line "$ZJSTATUS_LAYOUT" '^[[:space:]]*color_dim[[:space:]]+'    "                color_dim    \"${c_dim}\""
+        update_config_line "$ZJSTATUS_LAYOUT" '^[[:space:]]*color_accent[[:space:]]+' "                color_accent \"${c_accent}\""
+        update_config_line "$ZJSTATUS_LAYOUT" '^[[:space:]]*color_active[[:space:]]+' "                color_active \"${c_active}\""
+        update_config_line "$ZJSTATUS_LAYOUT" '^[[:space:]]*color_alert[[:space:]]+'  "                color_alert  \"${c_alert}\""
+      }
+      run_with_spinner "Updating zjstatus colors in $(basename "$ZJSTATUS_LAYOUT")" configure_zjstatus
+    else
+      hint_line "Or use default_layout \"${VARIANT}\" in config.kdl for the bundled zjstatus layout"
+    fi
   fi
 else
   skip_line "Skipped Zellij"

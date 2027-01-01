@@ -1,0 +1,58 @@
+// Blood theme layout for Zellij + zjstatus
+// https://github.com/dj95/zjstatus
+layout {
+    default_tab_template {
+        children
+        pane size=1 borderless=true {
+            plugin location="https://github.com/dj95/zjstatus/releases/download/v0.25.0/zjstatus.wasm" {
+                // Blood (blood-lang.org)
+                color_bg     "#0a0a0a"
+                color_bg2    "#1d1d1d"
+                color_bg3    "#4b1a26"
+                color_fg     "#e3e1dd"
+                color_bright "#f2f2f2"
+                color_dim    "#686868"
+                color_accent "#dc1f3a"
+                color_active "#ff4258"
+                color_alert  "#d1bc8c"
+                color_sage   "#9ccb7e"
+
+                format_left   "#[fg=$bg,bg=$accent,bold] 🩸 {session} #[fg=$accent,bg=$bg2]#[fg=$fg,bg=$bg2] {command_host} #[fg=$bg2,bg=$bg]{mode}"
+                format_center "{tabs}"
+                format_right  "#[fg=$bg2,bg=$bg]#[fg=$alert,bg=$bg2] {datetime} "
+                format_space  "#[bg=$bg]"
+                format_hide_on_overlength "true"
+                format_precedence "lrc"
+
+                mode_normal       ""
+                mode_locked       "#[fg=$bg,bg=$active,bold] LOCKED #[fg=$active,bg=$bg]"
+                mode_tmux         "#[fg=$bg,bg=$alert,bold] PREFIX #[fg=$alert,bg=$bg]"
+                mode_pane         "#[fg=$bg,bg=$accent,bold] PANE #[fg=$accent,bg=$bg]"
+                mode_tab          "#[fg=$bg,bg=$accent,bold] TAB #[fg=$accent,bg=$bg]"
+                mode_scroll       "#[fg=$bg,bg=$alert,bold] SCROLL #[fg=$alert,bg=$bg]"
+                mode_search       "#[fg=$bg,bg=$alert,bold] SEARCH #[fg=$alert,bg=$bg]"
+                mode_enter_search "#[fg=$bg,bg=$alert,bold] SEARCH #[fg=$alert,bg=$bg]"
+                mode_rename_tab   "#[fg=$bg,bg=$sage,bold] RENAME #[fg=$sage,bg=$bg]"
+                mode_rename_pane  "#[fg=$bg,bg=$sage,bold] RENAME #[fg=$sage,bg=$bg]"
+                mode_session      "#[fg=$bg,bg=$active,bold] SESSION #[fg=$active,bg=$bg]"
+                mode_resize       "#[fg=$bg,bg=$active,bold] RESIZE #[fg=$active,bg=$bg]"
+                mode_move         "#[fg=$bg,bg=$active,bold] MOVE #[fg=$active,bg=$bg]"
+
+                tab_normal              "#[fg=$dim,bg=$bg] ({index}) {name} "
+                tab_normal_sync         "#[fg=$dim,bg=$bg] ({index}) {name} [S] "
+                tab_active              "#[fg=$bright,bg=$bg3,bold] ({index}) {name} "
+                tab_active_fullscreen   "#[fg=$bright,bg=$bg3,bold] ({index}) {name} [Z] "
+                tab_normal_fullscreen   "#[fg=$dim,bg=$bg] ({index}) {name} [Z] "
+
+                command_host_command    "hostname -s"
+                command_host_format     "{stdout}"
+                command_host_interval   "0"
+                command_host_rendermode "static"
+
+                datetime          "{format}"
+                datetime_format   "%H:%M  %a %d %b"
+                datetime_timezone "UTC"
+            }
+        }
+    }
+}
